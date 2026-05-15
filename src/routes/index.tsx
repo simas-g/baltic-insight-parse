@@ -2,18 +2,19 @@ import { createFileRoute } from "@tanstack/react-router";
 import { LeadForm } from "@/components/LeadForm";
 import { Toaster } from "@/components/ui/sonner";
 import { FileText, Languages, BarChart3, ShieldCheck } from "lucide-react";
+import dealspacerLogo from "@/assets/logo-dealspacer.png";
 
 export const Route = createFileRoute("/")({
   component: Index,
   head: () => ({
     meta: [
-      { title: "Baltic Earnings Intelligence — Investor-ready summaries in minutes" },
+      { title: "Dealspacer — Baltic earnings, decoded in minutes" },
       {
         name: "description",
         content:
           "Upload any Baltic earnings report (PDF, CSV, HTML) and get a translated, chart-rich investor summary in English, Estonian, Latvian or Lithuanian.",
       },
-      { property: "og:title", content: "Baltic Earnings Intelligence" },
+      { property: "og:title", content: "Dealspacer" },
       {
         property: "og:description",
         content:
@@ -57,13 +58,13 @@ function Index() {
       />
 
       <header className="mx-auto flex max-w-6xl items-center justify-between px-6 py-6">
-        <div className="flex items-center gap-2">
-          <div
-            className="h-8 w-8 rounded-lg"
-            style={{ backgroundImage: "var(--gradient-primary)" }}
-            aria-hidden
+        <div className="flex items-center">
+          <img
+            src={dealspacerLogo}
+            alt="Dealspacer"
+            className="h-7 w-auto"
+            style={{ filter: "invert(1)" }}
           />
-          <span className="font-semibold tracking-tight">Baltic Earnings Intelligence</span>
         </div>
         <a
           href="#access"
@@ -145,7 +146,7 @@ function Index() {
 
       <footer className="border-t">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-6 py-8 text-sm text-muted-foreground sm:flex-row">
-          <span>© {new Date().getFullYear()} Baltic Earnings Intelligence</span>
+          <span>© {new Date().getFullYear()} Dealspacer</span>
           <span>Currently in private preview.</span>
         </div>
       </footer>
